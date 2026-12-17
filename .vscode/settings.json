@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "*.blade.php": "blade"
+    },
+    "emmet.includeLanguages": {
+        "blade": "html"
+    },
+    "editor.tabSize": 4,
+    "php.validate.enable": true
+}
